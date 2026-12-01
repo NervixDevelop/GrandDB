@@ -5144,9 +5144,20 @@
     "title": "Неоновая Маска Белая",
     "cat": "accessories",
     "sub": "Лицо",
+    "type": "Лицо",
     "img": "images/umx4p9cg6k9l.webp",
     "rarity": "Редкий",
     "added": "2026-12-01",
     "iv": 1796129993673
+  },
+  {
+    "id": "umx4qgndn4c6",
+    "title": "Вечный Ранкер",
+    "cat": "accessories",
+    "sub": "Лицо",
+    "img": "images/umx4qgndn4c6.webp",
+    "rarity": "Эпический",
+    "added": "2026-12-01",
+    "iv": 1796131822480
   }
 ]

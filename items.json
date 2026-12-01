@@ -5177,9 +5177,20 @@
     "title": "Неоновая Маска Красная",
     "cat": "accessories",
     "sub": "Лицо",
+    "type": "Лицо",
     "img": "images/umx4qk6q9t3s.webp",
     "rarity": "Редкий",
     "added": "2026-12-01",
     "iv": 1796131971581
+  },
+  {
+    "id": "umx4qlp5klx7",
+    "title": "Неоновая Маска Зелёная",
+    "cat": "accessories",
+    "sub": "Лицо",
+    "img": "images/umx4qlp5klx7.webp",
+    "rarity": "Редкий",
+    "added": "2026-12-01",
+    "iv": 1796132102714
   }
 ]

@@ -5132,10 +5132,21 @@
     "title": "Скин Скорпион",
     "cat": "cloth",
     "sub": "Костюм",
+    "type": "Костюм",
     "img": "images/umww6cslwja6.webp",
-    "rarity": "Эпический",
     "gender": "Мужской",
+    "rarity": "Эпический",
     "added": "2026-11-25",
     "iv": 1795614340958
+  },
+  {
+    "id": "umx4p9cg6k9l",
+    "title": "Неоновая Маска Белая",
+    "cat": "accessories",
+    "sub": "Лицо",
+    "img": "images/umx4p9cg6k9l.webp",
+    "rarity": "Редкий",
+    "added": "2026-12-01",
+    "iv": 1796129993673
   }
 ]

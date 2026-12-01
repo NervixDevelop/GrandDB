@@ -5166,9 +5166,20 @@
     "title": "Золотая маска быка",
     "cat": "accessories",
     "sub": "Лицо",
+    "type": "Лицо",
     "img": "images/umx4qiie1qlt.webp",
     "rarity": "Редкий",
     "added": "2026-12-01",
     "iv": 1796131899014
+  },
+  {
+    "id": "umx4qk6q9t3s",
+    "title": "Неоновая Маска Красная",
+    "cat": "accessories",
+    "sub": "Лицо",
+    "img": "images/umx4qk6q9t3s.webp",
+    "rarity": "Редкий",
+    "added": "2026-12-01",
+    "iv": 1796131971581
   }
 ]

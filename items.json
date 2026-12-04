@@ -8251,7 +8251,7 @@
     "brand": "Koenigsegg",
     "gid": "koenigsegg_agera_rs",
     "speed": 0,
-    "price": 0,
+    "price": 75000000,
     "added": "2026-12-03",
     "iv": 1796341231455
   },
@@ -8265,7 +8265,7 @@
     "brand": "LADA",
     "gid": "magnaris_2114",
     "speed": 0,
-    "price": 0,
+    "price": 120000,
     "added": "2026-12-03",
     "iv": 1796341231455
   },
